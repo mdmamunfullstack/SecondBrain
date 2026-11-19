@@ -1,0 +1,97 @@
+/* --- 1. Left & Right Header Row (Like Image 1) --- */
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+.card-title-left {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.card-badge-right {
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+/* --- 2. Standard Content Box --- */
+.info-box {
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 1px solid transparent;
+}
+
+.info-box-subtitle {
+  font-size: 1.05em;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* --- 3. Dashboard Center KPI Box (Like Image 2) --- */
+.kpi-box {
+  padding: 24px 20px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 12px 0;
+}
+
+.kpi-metric {
+  font-size: 2.1em;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.kpi-title {
+  font-size: 1.1em;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin-bottom: 4px;
+}
+
+.kpi-desc {
+  font-size: 0.9em;
+  color: #5f6368;
+}
+
+/* --- 4. Colorize & Capitalize First Letter --- */
+.cap-letter::first-letter {
+  font-size: 1.6em;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-right: 2px;
+  line-height: 1;
+}
+
+.cap-blue::first-letter { color: #1967D2; }
+.cap-green::first-letter { color: #137333; }
+.cap-amber::first-letter { color: #B06000; }
+.cap-red::first-letter { color: #C5221F; }
+
+/* --- 5. Color Variants --- */
+/* Blue (Dashboard / Deep Work) */
+.theme-blue { background-color: #E8F0FE; border-color: #C2D7FA; }
+.theme-blue .accent-text { color: #1967D2; }
+.badge-blue { background-color: #D2E3FC; color: #1967D2; }
+
+/* Green (Thriving) */
+.theme-green { background-color: #E6F4EA; border-color: #B7DFC1; }
+.theme-green .accent-text { color: #137333; }
+.badge-green { background-color: #CEEAD6; color: #137333; }
+
+/* Amber (Mid-range) */
+.theme-amber { background-color: #FEF7E0; border-color: #FDE293; }
+.theme-amber .accent-text { color: #B06000; }
+.badge-amber { background-color: #FEEFC3; color: #B06000; }
+
+/* Red (Challenges) */
+.theme-red { background-color: #FCE8E6; border-color: #F6AEA9; }
+.theme-red .accent-text { color: #C5221F; }
+.badge-red { background-color: #FAD2CF; color: #C5221F; }

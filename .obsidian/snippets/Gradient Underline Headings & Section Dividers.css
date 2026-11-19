@@ -1,0 +1,27 @@
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.75em;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #1967D2;
+  margin-bottom: 4px;
+}
+
+.heading-accent {
+  font-size: 1.4em;
+  font-weight: 800;
+  padding-bottom: 8px;
+  margin-top: 0;
+  margin-bottom: 14px;
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(to right, #1967D2 30%, #E8F0FE 100%) 1;
+}
+
+/* Clean decorative divider */
+.fancy-divider {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, rgba(0,0,0,0), rgba(25, 103, 210, 0.4), rgba(0,0,0,0));
+  margin: 24px 0;
+}

@@ -24,4 +24,10 @@
 	- Hourly Webjob
 - MID, DocId, FirstName, LastName Null rakha jabe na
 - Limit Attachment Size 
-- 
+
+
+## Office Annual Meeting 2026
+- Delight customer Need 
+- Speak Up Initiative 
+- Career Path 
+- Learn

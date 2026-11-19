@@ -1,0 +1,77 @@
+
+/* ===================================
+   OBSIDIAN TIMELINE
+   =================================== */
+
+.timeline {
+    position: relative;
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: var(--interactive-accent);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 28px;
+    padding: 14px 18px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 10px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--interactive-accent);
+    border: 3px solid var(--background-primary);
+}
+
+.timeline-date {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-accent);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.timeline-title {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-normal);
+}
+
+.timeline-content {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-muted);
+}
+
+/* Completed milestone */
+.timeline-item.completed::before {
+    background: #22c55e;
+}
+
+/* Current milestone */
+.timeline-item.current::before {
+    background: #f59e0b;
+}
+
+/* Future milestone */
+.timeline-item.upcoming::before {
+    background: var(--text-faint);
+}

@@ -49,14 +49,14 @@ Use this checklist:
 
 Also track a few simple metrics:
 
-|Metric|What it tells you|
-|---|---|
-|Open P1/P2 bugs|Current quality risks|
-|Overdue tasks|Delivery health|
-|Blocked tasks|Team dependencies|
-|PR review waiting time|Review bottlenecks|
-|Completed vs planned work|Planning accuracy|
-|Reopened bugs|Fix quality|
+| Metric                    | What it tells you     |
+| ------------------------- | --------------------- |
+| Open P1/P2 bugs           | Current quality risks |
+| Overdue tasks             | Delivery health       |
+| Blocked tasks             | Team dependencies     |
+| PR review waiting time    | Review bottlenecks    |
+| Completed vs planned work | Planning accuracy     |
+| Reopened bugs             | Fix quality           |
 
 # 10. Follow these 10 practical rules
 
@@ -157,3 +157,24 @@ Run a short bug triage session every working day.
 |6|Track fix and QA verification|
 
 My recommendation: Keep a separate view for P0/P1 bugs so they never disappear among normal feature work.
+
+
+<div class="card-header-row">
+  <span class="card-title-left">Thriving</span>
+  <span class="card-badge-right badge-green">ভালো অবস্থা</span>
+</div>
+
+<div class="info-box theme-green">
+  <div class="info-box-subtitle accent-text">সুস্থ ও কর্মক্ষম</div>
+  <ul>
+    <li>ভালো ঘুম ও মুড</li>
+    <li>কাজে মনোযোগ</li>
+    <li>আত্মবিশ্বাস ও উদ্যম</li>
+  </ul>
+</div>
+
+
+
+<p class="cap-letter cap-blue">focus on one high-priority task without switching contexts.</p>
+
+<p class="cap-letter cap-green">track your daily progress consistently to build momentum.</p> 
